@@ -1,0 +1,36 @@
+<section class="hero" id="accueil">
+	<div class="container hero-grid">
+		<div class="hero-copy">
+			<div class="hero-kicker reveal"><span>Agence de communication</span><span class="dot"></span><span>Bamako</span></div>
+			<h1 class="reveal">Nous donnons de l'intelligence à <em>votre communication.</em></h1>
+			<p class="hero-lead reveal">Nous transformons vos idées en stratégies, vos ambitions en marques et vos projets en expériences de communication impactantes.</p>
+			<div class="hero-actions reveal"><a class="btn btn-primary" href="#services">Découvrir nos services <span>→</span></a><a class="btn btn-light" href="#contact">Parlons de votre projet</a></div>
+			<a class="hero-portfolio-link reveal" href="#portfolio">Voir nos réalisations <span>↘</span></a>
+		</div>
+		<div class="hero-art reveal" role="img" aria-label="Logo et identité d'Intelligentsia Communication">
+			<!-- <div class="art-caption">STUDIO CRÉATIF <span>•</span> BAMAKO</div> -->
+			<div class="logo-frame"><img src="/logo.png" alt="" width="323" height="320" /><span>COMMUNIQUER EN TOUTE INTELLIGENCE</span></div>
+			<!-- <div class="hero-sticker"><span>Vos idées</span><strong>en grand.</strong><i>↗</i></div> -->
+			<!-- <div class="hero-note"><span class="note-dot"></span><strong>Une vision.<br/>Des idées qui avancent.</strong></div> -->
+			<div class="hero-spark">✳</div>
+		</div>
+	</div>
+	<div class="hero-ticker"><div><span>Communication</span><b>✦</b><span>Création</span><b>✦</b><span>Stratégie</span><b>✦</b><span>Impact</span><b>✦</b><span>Formation</span></div></div>
+</section>
+<style>
+.hero{position:relative;min-height:820px;height:min(920px,100vh);overflow:hidden;color:#fff;background-color:var(--red-950);background-image:linear-gradient(90deg,rgba(18,12,16,.72),rgba(18,12,16,.42) 48%,rgba(18,12,16,.18)),url("/hero-background.png");background-position:center,center 46%;background-size:cover;background-repeat:no-repeat}
+.hero-grid{position:relative;z-index:1;height:calc(100% - 64px);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:32px;padding-top:72px}
+.hero-copy{position:relative;z-index:2;max-width:720px}.hero-kicker{display:flex;align-items:center;gap:12px;margin-bottom:28px;color:rgba(255,255,255,.72);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green-500);box-shadow:0 0 0 5px rgba(88,173,89,.16)}
+h1{max-width:720px;margin:0;font-family:"Manrope";font-size:clamp(54px,6.6vw,92px);line-height:.92;letter-spacing:-.07em}h1 em{display:block;color:var(--gold);font-style:normal}
+.hero-lead{max-width:580px;margin:28px 0 34px;color:rgba(255,255,255,.72);font-size:17px;line-height:1.7}.hero-actions{display:flex;gap:12px}.hero-actions .btn{min-width:190px}
+.hero-portfolio-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:rgba(255,255,255,.82);font-size:13px;font-weight:800}.hero-portfolio-link span{color:var(--gold);transition:transform .2s}.hero-portfolio-link:hover span{transform:translate(2px,2px)}
+.hero-art{position:relative;height:530px}.art-caption{position:absolute;z-index:3;top:18px;right:30px;color:rgba(255,255,255,.64);font-size:9px;font-weight:800;letter-spacing:.2em}.art-caption span{padding:0 7px;color:var(--gold)}
+.logo-frame{position:absolute;top:50%;right:18px;width:min(440px,100%);aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(255,255,255,.55);border-radius:48% 48% 40% 40%;background:var(--cream);box-shadow:0 40px 100px rgba(0,0,0,.28);transform:translateY(-50%) rotate(3deg)}
+.logo-frame::before{content:"";position:absolute;inset:14px;border:1px solid rgba(88,173,89,.5);border-radius:inherit}.logo-frame::after{content:"";position:absolute;inset:24px;border:1px dashed rgba(59,14,27,.2);border-radius:inherit;pointer-events:none}
+.logo-frame img{position:relative;z-index:1;width:77%;height:auto;object-fit:contain}.logo-frame>span{position:absolute;z-index:2;bottom:23px;padding:7px 12px;border-radius:999px;background:var(--red-950);color:#fff;font-size:8px;font-weight:800;letter-spacing:.16em}
+.hero-sticker{position:absolute;z-index:4;top:105px;left:-10px;width:126px;height:126px;display:flex;flex-direction:column;justify-content:center;padding:18px;border-radius:50%;background:var(--gold);color:var(--red-950);transform:rotate(-12deg);box-shadow:0 16px 35px rgba(0,0,0,.18)}.hero-sticker span{font-size:10px;font-weight:700}.hero-sticker strong{font-family:"Manrope";font-size:22px;line-height:1}.hero-sticker i{position:absolute;right:18px;bottom:17px;font-size:18px;font-style:normal}
+.hero-note{position:absolute;z-index:4;right:-5px;bottom:35px;display:flex;align-items:center;gap:12px;padding:15px 19px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(255,255,255,.11);backdrop-filter:blur(14px)}.hero-note strong{font-family:"Manrope";font-size:12px;line-height:1.4}.note-dot{width:10px;height:10px;border-radius:50%;background:var(--green-500);box-shadow:0 0 0 6px rgba(88,173,89,.15)}
+.hero-spark{position:absolute;top:68px;right:112px;color:var(--green-500);font-size:34px}.hero-ticker{position:absolute;bottom:0;left:0;width:100%;height:64px;display:flex;align-items:center;overflow:hidden;background:var(--gold);color:var(--red-950)}.hero-ticker div{width:100%;display:flex;justify-content:space-around;align-items:center;font-family:"Manrope";font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero-ticker b{color:var(--green-800)}
+@media(max-width:980px){.hero{height:auto;min-height:760px}.hero-grid{grid-template-columns:1fr .8fr;height:696px}.logo-frame{width:min(360px,100%)}.hero-art{height:450px}.hero-sticker{width:105px;height:105px;left:-12px}.hero-sticker strong{font-size:19px}}
+@media(max-width:720px){.hero{min-height:970px}.hero-grid{height:auto;min-height:916px;display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:118px;padding-bottom:50px}.hero-kicker{margin-bottom:20px;font-size:9px}.hero-lead{margin:20px 0 24px;font-size:15px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.hero-art{height:360px;margin-top:8px}.logo-frame{right:50%;width:300px;transform:translate(50%,-50%) rotate(3deg)}.logo-frame>span{bottom:16px;font-size:7px}.hero-sticker{top:22px;left:calc(50% - 166px);width:84px;height:84px;padding:12px}.hero-sticker span{font-size:8px}.hero-sticker strong{font-size:16px}.hero-sticker i{right:12px;bottom:10px;font-size:14px}.hero-note{right:calc(50% - 165px);bottom:4px;padding:10px 12px}.hero-note strong{font-size:10px}.hero-spark{top:38px;right:calc(50% - 150px);font-size:26px}.hero-ticker{height:54px}.hero-ticker div{justify-content:center;gap:18px;font-size:10px}.hero-ticker div span:nth-of-type(n+3),.hero-ticker div b:nth-of-type(n+3){display:none}}
+</style>

@@ -1,0 +1,49 @@
+<section class="partners" aria-labelledby="partners-title">
+	<div class="container">
+		<div class="partners-head reveal">
+			<div><div class="eyebrow">Nos partenaires</div><h2 id="partners-title">Ils nous font confiance.</h2></div>
+			<p>Des organisations et des marques qui nous confient leurs idées, leur image et leurs ambitions.</p>
+		</div>
+		<ol class="partner-grid" aria-label="Partenaires, dans l'ordre fourni">
+			<li><img src="/partners/hcnls.png" alt="HCNLS — Secrétariat exécutif" loading="lazy" /></li>
+			<li><img src="/partners/institut-langues-commerce-international.png" alt="Institut de langues et de commerce international" loading="lazy" /></li>
+			<li><img src="/partners/ordre-geologues-mali.png" alt="Ordre des Géologues du Mali" loading="lazy" /></li>
+			<li><img src="/partners/prostyle-editions.png" alt="Prostyle Éditions" loading="lazy" /></li>
+			<li><img src="/partners/ajpmali.png" alt="AJPJMALI" loading="lazy" /></li>
+			<li><img src="/partners/ateliers-nissondiya.png" alt="Les Ateliers Nissondiya" loading="lazy" /></li>
+			<li><img src="/partners/costa-prod.png" alt="Costa Prod" loading="lazy" /></li>
+			<li><img src="/partners/universite-polytechnique-isppp.png" alt="Université polytechnique ISPPP" loading="lazy" /></li>
+			<li><img src="/partners/universite-privee-prince-moulay-hassan.png" alt="Université privée Prince Moulay Hassan" loading="lazy" /></li>
+			<li><img src="/partners/camp.png" alt="CAMP — Technologique et Culturel" loading="lazy" /></li>
+			<li><img src="/partners/life-print.png" alt="Life Print" loading="lazy" /></li>
+		</ol>
+	</div>
+</section>
+<section class="contact" id="contact">
+	<div class="container contact-grid">
+		<div class="contact-copy reveal"><div class="eyebrow">Contactez-nous</div><h2>Votre prochain projet commence <em>ici.</em></h2><p>Vous avez une idée, un projet ou un besoin en communication ? Parlons-en. Notre équipe est prête à vous accompagner et à transformer vos ambitions en résultats.</p>
+			<div class="contact-actions"><a class="contact-action" href="tel:+22372890865"><span>☎</span><div><small>Appeler</small><strong>+223 72 89 08 65</strong></div></a><a class="contact-action" href="tel:+22374714521"><span>☎</span><div><small>Appeler</small><strong>+223 74 71 45 21</strong></div></a><a class="contact-action" href="tel:+22382093765"><span>☎</span><div><small>Appeler</small><strong>+223 82 09 37 65</strong></div></a><a class="contact-action" href="mailto:intelligentsiacommunicationml@gmail.com"><span>@</span><div><small>Email</small><strong>Nous écrire</strong></div></a><a class="contact-action" href="https://wa.me/22372890865" target="_blank" rel="noopener"><span>◉</span><div><small>WhatsApp</small><strong>Démarrer la discussion</strong></div></a></div>
+			<div class="location"><span>⌖</span><div><small>Notre adresse</small><strong>Kabala, Terminus, près de l'immeuble Balla Guimba</strong></div><a href="https://maps.google.com/?q=Kabala+Balla+Guimba+Bamako+Mali" target="_blank" rel="noopener" aria-label="Obtenir l'itinéraire">↗</a></div>
+		</div>
+		<form class="contact-form reveal" action="mailto:intelligentsiacommunicationml@gmail.com" method="post" enctype="text/plain">
+			<div class="form-row"><label>Nom et prénom<input type="text" name="name" placeholder="Votre nom" required /></label><label>Téléphone<input type="tel" name="phone" placeholder="+223" required /></label></div>
+			<label>Email<input type="email" name="email" placeholder="vous@entreprise.com" required /></label>
+			<label>Type de service<select name="service" required><option value="">Sélectionnez un service</option><option>Impression numérique</option><option>Communication & stratégie</option><option>Production de contenus</option><option>Formation & coaching</option><option>Accompagnement rédactionnel</option></select></label>
+			<label>Décrivez votre projet<textarea name="message" rows="5" placeholder="Parlez-nous de vos objectifs..." required></textarea></label>
+			<button class="btn btn-primary" type="submit">Envoyer ma demande <span>→</span></button>
+		</form>
+	</div>
+</section>
+<script>
+	const revealObserver = new IntersectionObserver((entries) => {
+		entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); } });
+	}, { threshold: 0.12 });
+	document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
+</script>
+<style>
+.partners{position:relative;overflow:hidden;padding:82px 0;border-bottom:1px solid rgba(59,14,27,.09);background:#fff}.partners::before{content:"";position:absolute;top:-210px;left:-180px;width:420px;height:420px;border-radius:50%;background:rgba(88,173,89,.06)}.partners .container{position:relative}.partners-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:36px}.partners-head h2{margin:0;font-family:"Manrope";font-size:clamp(34px,4vw,48px);letter-spacing:-.05em}.partners-head p{max-width:350px;margin:0 0 5px;color:var(--muted);line-height:1.6}.partner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}.partner-grid li{height:142px;display:grid;place-items:center;padding:16px;border:1px solid rgba(59,14,27,.1);border-radius:16px;background:var(--cream);transition:transform .28s,border-color .28s,box-shadow .28s}.partner-grid img{display:block;width:100%;height:108px;object-fit:contain;filter:none;opacity:1}.partner-grid li:hover{transform:translateY(-5px);border-color:rgba(88,173,89,.65);box-shadow:0 14px 30px rgba(59,14,27,.08)}
+.contact{padding:110px 0;background:var(--cream)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px}.contact-copy h2{max-width:520px;margin:0;font-family:"Manrope";font-size:clamp(44px,5vw,66px);line-height:.98;letter-spacing:-.06em}.contact-copy h2 em{display:block;color:var(--green-800);font-style:normal}.contact-copy>p{max-width:520px;margin:24px 0 30px;color:var(--muted);line-height:1.75}.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.contact-action{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid rgba(59,14,27,.12);border-radius:12px;background:#fff;transition:transform .25s,border-color .25s,box-shadow .25s}.contact-action:hover{transform:translateY(-3px);border-color:var(--green-500);box-shadow:0 10px 24px rgba(59,14,27,.08)}.contact-action:first-child{grid-column:1/-1}.contact-action>span{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:rgba(88,173,89,.15);color:var(--green-900)}.contact-action div{display:grid}.contact-action small,.location small{color:var(--muted);font-size:10px}.contact-action strong{margin-top:3px;font-size:12px}.location{display:flex;align-items:center;gap:12px;margin-top:10px;padding:14px;border-radius:12px;background:var(--red-950);color:#fff}.location>span{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.1)}.location div{display:grid;flex:1}.location small{color:rgba(255,255,255,.62)}.location strong{margin-top:3px;font-size:11px}.location>a{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--red-950)}
+.contact-form{display:grid;gap:16px;padding:38px;border-radius:22px;background:#fff;box-shadow:0 24px 70px rgba(59,14,27,.12)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact-form label{display:grid;gap:8px;color:var(--ink);font-size:12px;font-weight:800}.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid rgba(59,14,27,.14);border-radius:10px;background:var(--cream);color:var(--ink);outline:none}.contact-form input,.contact-form select{height:52px;padding:0 14px}.contact-form textarea{resize:vertical;padding:14px}.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--green-500);box-shadow:0 0 0 3px rgba(88,173,89,.14)}.contact-form .btn{justify-self:start;margin-top:4px}
+@media(max-width:900px){.partners-head{align-items:start;flex-direction:column;gap:16px}.partners-head p{max-width:500px}.partner-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.partners{padding:66px 0}.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.partner-grid li{height:124px;padding:12px}.partner-grid img{height:96px}.contact{padding:76px 0}.contact-grid{gap:42px}.contact-actions{grid-template-columns:1fr}.contact-action:first-child{grid-column:auto}.form-row{grid-template-columns:1fr}.contact-form{padding:22px}.contact-copy h2{font-size:44px}}
+</style>
